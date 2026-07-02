@@ -1,0 +1,28 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`renderCompactDashboard > matches the compact snapshot 1`] = `
+"all-models  █████░░░░░ 52%  resets in 3d 4h
+fable       ████████░░ 84%  resets in 3d 4h"
+`;
+
+exports[`renderDashboard (color) > matches the colored snapshot 1`] = `
+"  [1m[38;2;217;119;87mClaude Code · usage[39m[22m
+  [38;2;230;230;230myou@example.com · Max[39m          [38;2;138;138;138mfetched 2026-07-02 14:03[39m
+
+  [38;2;230;230;230mCurrent week (all models)[39m
+  [38;2;74;222;128m███████████████[39m[38;2;58;58;58m░░░░░░░░░░░░░[39m  [1m[38;2;74;222;128m 52%[39m[22m      [38;2;138;138;138m1.24M / 2.4M tokens · resets in 3d 4h[39m
+
+  [38;2;230;230;230mCurrent week (Fable)[39m
+  [38;2;251;191;36m████████████████████████[39m[38;2;58;58;58m░░░░[39m  [1m[38;2;251;191;36m 84%[39m[22m      [38;2;138;138;138m430K / 512K tokens · resets in 3d 4h[39m"
+`;
+
+exports[`renderDashboard (plain) > matches the plain-text snapshot 1`] = `
+"  Claude Code · usage
+  you@example.com · Max          fetched 2026-07-02 14:03
+
+  Current week (all models)
+  ███████████████░░░░░░░░░░░░░   52%      1.24M / 2.4M tokens · resets in 3d 4h
+
+  Current week (Fable)
+  ████████████████████████░░░░   84%      430K / 512K tokens · resets in 3d 4h"
+`;
